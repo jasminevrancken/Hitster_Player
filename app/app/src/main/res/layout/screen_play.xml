@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Screen" android:gravity="center_horizontal">
+    <LinearLayout style="@style/TopBar">
+        <TextView android:id="@+id/back" style="@style/BackLink" android:text="‹ Games" />
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView android:id="@+id/timerLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:textSize="14sp" />
+        <TextView android:id="@+id/modeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:letterSpacing="0.12" />
+    </LinearLayout>
+
+    <!-- ORIGINAL -->
+    <LinearLayout android:id="@+id/originalBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+            <TextView android:id="@+id/neon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HITSTER" android:textColor="#EFFFF9" android:textSize="34sp" android:letterSpacing="0.1" android:tag="neon" />
+            <TextView android:id="@+id/platform" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:textColor="#FFFFFF" android:textSize="32sp" android:tag="grotesk-bold" />
+        </LinearLayout>
+        <TextView android:id="@+id/edition" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="15sp" />
+        <Button android:id="@+id/origReveal" style="@style/OutlineBtn" android:layout_marginTop="40dp" android:text="Show answer" android:visibility="gone" />
+        <LinearLayout android:id="@+id/origNeonBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:orientation="vertical" android:gravity="center_horizontal" android:padding="34dp" android:visibility="gone">
+            <TextView android:id="@+id/origEra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textColor="#B8B8C4" android:textSize="15sp" android:letterSpacing="0.1" />
+            <TextView android:id="@+id/origYear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:textSize="52sp" android:tag="grotesk-bold" />
+            <TextView android:id="@+id/origArtist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textSize="24sp" android:tag="grotesk-bold" />
+            <TextView android:id="@+id/origTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:textColor="#FFFFFF" android:textSize="18sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- BINGO: spin -->
+    <LinearLayout android:id="@+id/spinBox" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <View android:layout_width="3dp" android:layout_height="70dp" android:background="#FFFFFF" />
+        <ImageView android:id="@+id/bigBall" android:layout_width="250dp" android:layout_height="250dp" android:src="@drawable/discoball" android:contentDescription="Spin the disco ball" android:clickable="true" android:focusable="true" />
+        <TextView android:id="@+id/spinTitle" style="@style/H2" android:layout_marginTop="36dp" android:textSize="30sp" android:text="Tap the disco ball" />
+        <TextView android:id="@+id/spinSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textColor="#FFFFFF" android:textSize="16sp" android:text="It picks this round's challenge.\nOne spin per round." />
+    </LinearLayout>
+
+    <!-- BINGO: challenge -->
+    <LinearLayout android:id="@+id/challengeBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+        <ImageView android:layout_width="96dp" android:layout_height="96dp" android:layout_marginTop="16dp" android:src="@drawable/discoball" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="THIS ROUND" android:textColor="#FFFFFF" android:textSize="15sp" android:letterSpacing="0.15" />
+        <LinearLayout android:id="@+id/neonBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical" android:gravity="center_horizontal" android:padding="34dp">
+            <TextView android:id="@+id/challengeTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="32sp" android:tag="grotesk-bold" />
+            <TextView android:id="@+id/challengeSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textColor="#B8B8C4" android:textSize="15sp" />
+            <TextView android:id="@+id/bingoAnswerMain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:textSize="30sp" android:tag="grotesk-bold" android:visibility="gone" />
+            <TextView android:id="@+id/bingoAnswerFull" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textColor="#FFFFFF" android:textSize="16sp" android:visibility="gone" />
+        </LinearLayout>
+        <Button android:id="@+id/bingoReveal" style="@style/OutlineBtn" android:layout_marginTop="18dp" android:text="Show answer" android:background="@drawable/btn_outline" android:visibility="gone" />
+    </LinearLayout>
+
+    <View android:id="@+id/spacerTop" android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:id="@+id/scan" style="@style/ScanBtn" android:layout_width="220dp" android:layout_height="220dp" android:contentDescription="Scan card">
+        <ImageView android:id="@+id/scanIcon" android:layout_width="97dp" android:layout_height="58dp" android:src="@drawable/ic_scan" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/scanLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Scan card" android:textColor="#0E0E12" android:textSize="22sp" android:textStyle="bold" />
+    </LinearLayout>
+    <Button android:id="@+id/nextRound" android:layout_width="match_parent" android:layout_height="64dp" android:background="@drawable/btn_white_pill"
+        android:text="Next round" android:textAllCaps="false" android:textColor="#0E0E12" android:textSize="20sp" android:textStyle="bold" android:stateListAnimator="@null" android:visibility="gone" />
+    <View android:id="@+id/spacerBottom" android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

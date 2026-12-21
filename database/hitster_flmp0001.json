@@ -1,0 +1,17 @@
+{
+ "sku": "flmp0001",
+ "name": "Floempie bonus",
+ "bonus": true,
+ "cards": [
+  {
+   "card": "00001",
+   "qr_url": "HITSTER-FLOEMPIE/flmp0001/00001",
+   "artist": "Eels",
+   "title": "I Like The Way This Is Going",
+   "year": "2010",
+   "spotify_id": "",
+   "deezer_id": "69000573",
+   "tidal_id": ""
+  }
+ ]
+}

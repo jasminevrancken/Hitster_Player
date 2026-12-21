@@ -1,0 +1,23 @@
+# Build output
+build/
+.gradle/
+*.apk
+*.aab
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing key and its passwords: never commit these
+keystore/
+*.keystore
+*.jks
+keystore.properties
+
+# Database script caches and logs
+__pycache__/
+lookup_cache.json
+isrc.json
+*.log

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Screen">
+    <LinearLayout style="@style/TopBar">
+        <TextView android:id="@+id/back" style="@style/BackLink" android:text="‹ Games" />
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView android:id="@+id/modeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:letterSpacing="0.12" />
+    </LinearLayout>
+    <TextView style="@style/H2" android:layout_marginTop="32dp" android:textSize="30sp" android:text="Game settings" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+        android:background="@drawable/card_dark" android:padding="22dp" android:orientation="vertical">
+        <Switch android:id="@+id/timerSwitch" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Countdown timer" android:textColor="#FFFFFF" android:textSize="19sp" android:textStyle="bold" />
+        <TextView style="@style/Muted" android:layout_marginTop="12dp" android:layout_width="match_parent"
+            android:text="Starts when the song starts. When time is up the phone buzzes and the music stops." />
+        <LinearLayout android:id="@+id/timerBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:id="@+id/chips1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:orientation="horizontal" />
+            <LinearLayout android:id="@+id/chips2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView style="@style/Muted" android:textSize="15sp" android:text="Custom" />
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <Button android:id="@+id/minus" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/btn_outline" android:text="−" android:textColor="#FFFFFF" android:textSize="22sp" android:contentDescription="5 seconds less" android:stateListAnimator="@null" />
+                <TextView android:id="@+id/timeValue" android:layout_width="72dp" android:layout_height="wrap_content" android:gravity="center" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+                <Button android:id="@+id/plus" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/btn_outline" android:text="+" android:textColor="#FFFFFF" android:textSize="22sp" android:contentDescription="5 seconds more" android:stateListAnimator="@null" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/themesCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:background="@drawable/card_dark" android:padding="22dp" android:orientation="horizontal" android:gravity="center_vertical" android:visibility="gone">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Number of themes" android:textColor="#FFFFFF" android:textSize="19sp" android:textStyle="bold" />
+            <TextView style="@style/Muted" android:layout_marginTop="4dp" android:text="Matches the rounds on the score sheet" />
+        </LinearLayout>
+        <Button android:id="@+id/themesMinus" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/btn_outline" android:text="−" android:textColor="#FFFFFF" android:textSize="22sp" android:contentDescription="One theme less" android:stateListAnimator="@null" />
+        <TextView android:id="@+id/themesValue" android:layout_width="56dp" android:layout_height="wrap_content" android:gravity="center" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+        <Button android:id="@+id/themesPlus" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/btn_outline" android:text="+" android:textColor="#FFFFFF" android:textSize="22sp" android:contentDescription="One theme more" android:stateListAnimator="@null" />
+    </LinearLayout>
+    <View android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/start" android:layout_width="match_parent" android:layout_height="64dp" android:background="@drawable/btn_white_pill"
+        android:text="Start game" android:textAllCaps="false" android:textColor="#0E0E12" android:textSize="20sp" android:textStyle="bold" android:stateListAnimator="@null" />
+</LinearLayout>

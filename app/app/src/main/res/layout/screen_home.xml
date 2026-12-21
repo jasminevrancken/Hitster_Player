@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Screen">
+    <LinearLayout style="@style/TopBar" android:gravity="end|center_vertical">
+        <ImageButton android:id="@+id/settings" android:layout_width="44dp" android:layout_height="44dp"
+            android:background="@drawable/round_dark" android:src="@drawable/ic_gear" android:contentDescription="Settings" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:orientation="horizontal" android:baselineAligned="true">
+        <TextView android:id="@+id/neon" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="HITSTER" android:textColor="#EFFFF9" android:textSize="34sp" android:letterSpacing="0.1" android:tag="neon" />
+        <TextView android:id="@+id/platform" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="14dp" android:text="Deezer" android:textColor="#FFFFFF" android:textSize="32sp" android:tag="grotesk-bold" />
+    </LinearLayout>
+    <TextView android:id="@+id/edition" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="15sp" />
+    <TextView style="@style/H2" android:layout_marginTop="24dp" android:layout_marginBottom="14dp" android:textSize="26sp" android:text="Choose your game" />
+    <LinearLayout android:id="@+id/gameOriginal" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/card_dark" android:padding="18dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="52dp" android:layout_height="52dp" android:src="@drawable/vinyl_small" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Original" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+            <TextView style="@style/Muted" android:layout_marginTop="4dp" android:text="Scan a card, listen, place it on your timeline" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/gameBingo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:background="@drawable/card_dark" android:padding="18dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="52dp" android:layout_height="52dp" android:src="@drawable/discoball" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bingo" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+            <TextView style="@style/Muted" android:layout_marginTop="4dp" android:text="Spin the disco ball for a challenge, then scan" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/gameOnTheGo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:background="@drawable/card_dark" android:padding="18dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+        <FrameLayout android:layout_width="52dp" android:layout_height="52dp">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:src="@drawable/discoball" android:importantForAccessibility="no" />
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="bottom|end" android:src="@drawable/ic_suitcase" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bingo on the Go" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+            <TextView style="@style/Muted" android:layout_marginTop="4dp" android:text="No cards needed: the app picks a random song" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/gameThread" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:background="@drawable/card_dark" android:padding="18dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="52dp" android:layout_height="52dp" android:src="@drawable/ic_thread" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Common Thread" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+            <TextView style="@style/Muted" android:layout_marginTop="4dp" android:text="Five songs, one theme: who finds it first?" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+    <TextView android:id="@+id/permissionHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/card_dark" android:padding="18dp" android:textColor="#FFFFFF" android:textSize="15sp"
+        android:text="Tap here to allow the cover screen (one time), so nobody can see the song title." android:visibility="gone" />
+</LinearLayout>

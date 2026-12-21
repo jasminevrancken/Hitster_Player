@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Screen" android:paddingLeft="22dp" android:paddingRight="22dp">
+    <LinearLayout style="@style/TopBar">
+        <TextView android:id="@+id/back" style="@style/BackLink" android:text="‹ Games" />
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView android:id="@+id/timerLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="14dp" android:textColor="#FFFFFF" android:textSize="14sp" />
+        <TextView android:id="@+id/roundLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/pill_dark" android:paddingLeft="14dp" android:paddingRight="14dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:textColor="#FFFFFF" android:textSize="15sp" android:tag="grotesk-bold" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <!-- playing -->
+            <LinearLayout android:id="@+id/playBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/neon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="COMMON THREAD" android:textColor="#EFFFF9" android:textSize="32sp" android:letterSpacing="0.06" android:tag="neon" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="What do these 5 songs have in common?" android:textColor="#F2F2F8" android:textSize="15sp" />
+                <LinearLayout android:id="@+id/ladder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Points for the right theme, by the song you locked in at" android:textColor="#F2F2F8" android:textSize="12sp" />
+                <LinearLayout android:id="@+id/row1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal" />
+                <LinearLayout android:id="@+id/row2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" />
+                <TextView android:id="@+id/help" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="#F2F2F8" android:textSize="13sp"
+                    android:text="Tap the CDs in any order. From song 2 on, write your guess and the song number on your sheet and flip it over. The hint unlocks after all 5 songs." />
+                <LinearLayout android:id="@+id/hintBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="vertical" android:padding="30dp" android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hint" android:textColor="#B8B8C4" android:textSize="13sp" />
+                    <TextView android:id="@+id/hintText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="22sp" android:tag="neon" />
+                </LinearLayout>
+            </LinearLayout>
+            <!-- reveal -->
+            <LinearLayout android:id="@+id/revealBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/H2" android:layout_marginTop="16dp" android:textSize="26sp" android:text="Flip your sheets!" android:tag="grotesk-bold" />
+                <LinearLayout android:id="@+id/themeBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="vertical" android:padding="32dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The common thread" android:textColor="#B8B8C4" android:textSize="13sp" />
+                    <TextView android:id="@+id/themeText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="8dp" android:textSize="26sp" android:tag="neon" />
+                    <LinearLayout android:id="@+id/songList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/scoreRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <Button android:id="@+id/threadButton" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="12dp" android:background="@drawable/btn_white_pill"
+        android:textAllCaps="false" android:textColor="#0E0E12" android:textSize="19sp" android:textStyle="bold" android:stateListAnimator="@null" />
+</LinearLayout>

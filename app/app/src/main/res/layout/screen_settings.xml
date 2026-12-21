@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Screen" android:background="#0E0E12">
+    <TextView android:id="@+id/back" style="@style/BackLink" android:text="‹ Back" />
+    <TextView style="@style/H2" android:layout_marginTop="24dp" android:textSize="30sp" android:text="Settings" />
+    <TextView style="@style/Muted" android:layout_marginTop="28dp" android:layout_marginBottom="12dp" android:letterSpacing="0.08" android:text="PLAY SONGS WITH" />
+    <LinearLayout android:id="@+id/options" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView style="@style/Muted" android:layout_marginTop="18dp" android:layout_width="match_parent"
+        android:text="You need the app installed and be logged in. Spotify and TIDAL may need a paid plan to play a chosen song." />
+</LinearLayout>
