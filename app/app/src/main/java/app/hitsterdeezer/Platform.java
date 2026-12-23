@@ -31,7 +31,9 @@ enum Platform {
                 return new String[]{"deezer://www.deezer.com/track/" + c.deezerId, "https://www.deezer.com/track/" + c.deezerId};
             default:
                 if (c.tidalId.isEmpty()) return new String[0];
-                return new String[]{"tidal://track/" + c.tidalId, "https://tidal.com/browse/track/" + c.tidalId};
+                // "?play=true" makes TIDAL start the song; without it TIDAL only opens the album page
+                return new String[]{"tidal://track/" + c.tidalId + "?play=true",
+                        "https://tidal.com/browse/track/" + c.tidalId + "?play=true"};
         }
     }
 
