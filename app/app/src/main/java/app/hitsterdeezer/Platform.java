@@ -6,7 +6,7 @@ import android.graphics.drawable.GradientDrawable;
 enum Platform {
     SPOTIFY("Spotify", 0xFF1DB954, "com.spotify.music", true),
     DEEZER("Deezer", 0xFFA238FF, "deezer.android.app", true),
-    TIDAL("TIDAL", 0xFF000000, "com.aspiro.tidal", false); // coming soon
+    TIDAL("TIDAL", 0xFF000000, "com.aspiro.tidal", true);
 
     final String label;
     final int color;

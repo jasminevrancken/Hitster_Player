@@ -46,9 +46,13 @@ final class ThemeEngine {
     private final List<Theme> themes = new ArrayList<>();
     private final Map<CardDatabase.Card, Set<Theme>> themesOf = new java.util.HashMap<>();
 
-    ThemeEngine(CardDatabase db) {
+    final Platform platform;
+
+    /** Themes from the songs that the chosen music app can play. */
+    ThemeEngine(CardDatabase db, Platform platform) {
+        this.platform = platform;
         List<CardDatabase.Card> all = new ArrayList<>();
-        for (CardDatabase.Card c : db.all()) if (!c.bonus) all.add(c);
+        for (CardDatabase.Card c : db.all()) if (!c.bonus && platform.links(c).length > 0) all.add(c);
 
         // 1. same release year
         Map<Integer, Theme> years = new java.util.TreeMap<>();

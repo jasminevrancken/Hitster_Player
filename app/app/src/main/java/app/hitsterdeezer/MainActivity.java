@@ -235,7 +235,7 @@ public class MainActivity extends Activity {
         lastCard = null;
         if (thread) {
             if (db == null) return;
-            if (themes == null) themes = new ThemeEngine(db);
+            if (themes == null || themes.platform != platform()) themes = new ThemeEngine(db, platform());
             usedThemes.clear();
             usedSongs.clear();
             roundNo = 0;
@@ -601,7 +601,7 @@ public class MainActivity extends Activity {
         Platform p = platform();
         String[] links = p.links(card);
         if (links.length == 0) {
-            Toast.makeText(this, "Card " + card.number + " has no " + p.label + " link yet", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Sorry, this song is not on " + p.label + ". Take another card.", Toast.LENGTH_LONG).show();
             return;
         }
         lastCard = card;

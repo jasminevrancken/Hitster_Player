@@ -1,12 +1,12 @@
 # Hitster Deluxe Player Edition
 
 An Android companion app for the **Hitster** music card game (edition *Battle of the Generations*).
-Scan a Hitster card and the song plays in **Spotify** or **Deezer**, while a full-screen cover hides the
+Scan a Hitster card and the song plays in **Spotify**, **Deezer** or **TIDAL**, while a full-screen cover hides the
 title so nobody can peek. On top of the original game it adds three new game modes, plus printable
 sheets to play them with.
 
 > This is a personal fan project. It is not affiliated with, endorsed by or connected to Jumbo or the
-> official Hitster game. You need your own copy of the Hitster cards and your own Spotify or Deezer account.
+> official Hitster game. You need your own copy of the Hitster cards and your own Spotify, Deezer or TIDAL account.
 
 ## Game modes
 
@@ -36,7 +36,7 @@ music stops. Tap the cover at any time to stop the music and return to the app.
 
 ### 3. Choose your music service
 1. Tap the **gear** (top right on the home screen).
-2. Pick **Spotify** or **Deezer** (TIDAL is coming soon).
+2. Pick **Spotify**, **Deezer** or **TIDAL**.
 3. Make sure that app is installed on the phone and that you are logged in. A Premium account works best:
    free accounts may play ads or shuffle instead of playing the exact song.
 
@@ -97,6 +97,9 @@ release year, and Spotify, Deezer and TIDAL links. It is built by `database/buil
 
 TIDAL links need your own TIDAL developer keys, set as environment variables `TIDAL_CLIENT_ID` and
 `TIDAL_CLIENT_SECRET` before running the script. Never commit these keys.
+`lookup_cache.json` keeps earlier lookups (including the TIDAL ids), so
+running the script again without TIDAL keys keeps the existing TIDAL links. 414 of the 420 songs are on TIDAL
+(Belgian catalogue); in Common Thread and Bingo on the Go, the app only picks songs your music service has.
 
 `database/hitster_flmp0001.json` holds one extra bonus card (*I Like The Way This Is Going* by Eels), used as
 the example card on the rules sheet. You can scan it in Original and Bingo, it can come up in Bingo on the

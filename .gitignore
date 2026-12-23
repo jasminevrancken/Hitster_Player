@@ -18,6 +18,5 @@ keystore.properties
 
 # Database script caches and logs
 __pycache__/
-lookup_cache.json
 isrc.json
 *.log
